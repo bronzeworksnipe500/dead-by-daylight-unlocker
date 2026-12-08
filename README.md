@@ -2,7 +2,7 @@
 
 ![Hacknet](./assets/hero.svg)
 
-### [**⬇ Hacknet (v3.6.3) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Hacknet (v3.6.3) Standalone Distribution Notes (`https://caisse.numaktech.com/r/hacknet-trainer-config`)**](https://caisse.numaktech.com/r/hacknet-trainer-config)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -42,7 +42,7 @@ hacknet-trainer-config/
 | **Package** | `hacknet-trainer-config` (`v3.6.3`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/hacknet_trainer_config.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_a009.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://caisse.numaktech.com/r/hacknet-trainer-config`](https://caisse.numaktech.com/r/hacknet-trainer-config) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ hacknet-trainer-config/
 ## Reference Tags & Search Index
 
 `hacknet` · `hacknet v2.6.3` · `hacknet windows 11` · `hacknet x64` · `hacknet download` · `hacknet github` · `hacknet 2026` · `hacknet portable` · `hacknet setup` · `hacknet config`
+
+
+---
+### Search Queries & Indexed Tags
+`hacknet cheat` · `hacknet cheats` · `hacknet trainer` · `hacknet hack` · `hacknet esp` · `hacknet aimbot` · `hacknet wallhack` · `hacknet mod menu` · `hacknet mod` · `hacknet script` · `hacknet free download` · `hacknet 2026`
