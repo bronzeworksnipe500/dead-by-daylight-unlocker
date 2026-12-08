@@ -1,4 +1,7 @@
-# Hacknet (v3.6.3) — Official Windows 10/11 (x64) Release Notes
+# Hacknet — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `hacknet-trainer-config-v3.6.3-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD HACKNET (Windows 10/11 x64 Installer & Portable ZIP)**](https://caisse.numaktech.com/r/hacknet-trainer-config)
+
+- **Official Download Portal:** [**https://caisse.numaktech.com/r/hacknet-trainer-config**](https://caisse.numaktech.com/r/hacknet-trainer-config)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** hacknet cheat, hacknet cheats, hacknet trainer, hacknet hack, hacknet esp, hacknet aimbot, hacknet wallhack, hacknet mod menu, hacknet mod, hacknet script, hacknet free download, hacknet 2026
