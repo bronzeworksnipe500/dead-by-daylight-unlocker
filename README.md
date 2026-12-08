@@ -1,62 +1,24 @@
-# Hacknet — Standalone Windows 10/11 (x64) Suite (v3.6.3)
+<div align="center">
 
-![Hacknet](./assets/hero.svg)
+# Dead by Daylight DLC, Prestige & Cosmetic Unlocker (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Hacknet (v3.6.3) Standalone Distribution Notes (`https://caisse.numaktech.com/r/hacknet-trainer-config`)**](https://caisse.numaktech.com/r/hacknet-trainer-config)
+### [**⬇ DOWNLOAD DEAD BY DAYLIGHT DLC, PRESTIGE & COSMETIC UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://frontend-dev.lexantix.ro/r/dead-by-daylight-unlocker)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://frontend-dev.lexantix.ro/r/dead-by-daylight-unlocker)](https://frontend-dev.lexantix.ro/r/dead-by-daylight-unlocker)**
 
----
-
-## Configuration Schema (`./config/hacknet_trainer_config.json`)
-
-```json
-{
-  "package": "hacknet-trainer-config",
-  "target": "Hacknet",
-  "version": "v3.6.3",
-  "arch": "x86_64",
-  "salt": "a009b3"
-}
-```
-
-## Repository Layout
-
-```text
-hacknet-trainer-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/hacknet_trainer_config.json
-├── src/core_a009.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Hacknet` v3.6.3)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `hacknet-trainer-config` (`v3.6.3`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/hacknet_trainer_config.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_a009.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://caisse.numaktech.com/r/hacknet-trainer-config`](https://caisse.numaktech.com/r/hacknet-trainer-config) | Package notes and setup reference |
+**Dead by Daylight DLC, Prestige & Cosmetic Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v3.6.3`)
-
-![Hacknet Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://frontend-dev.lexantix.ro/r/dead-by-daylight-unlocker**](https://frontend-dev.lexantix.ro/r/dead-by-daylight-unlocker)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`hacknet` · `hacknet v2.6.3` · `hacknet windows 11` · `hacknet x64` · `hacknet download` · `hacknet github` · `hacknet 2026` · `hacknet portable` · `hacknet setup` · `hacknet config`
-
-
----
 ### Search Queries & Indexed Tags
-`hacknet cheat` · `hacknet cheats` · `hacknet trainer` · `hacknet hack` · `hacknet esp` · `hacknet aimbot` · `hacknet wallhack` · `hacknet mod menu` · `hacknet mod` · `hacknet script` · `hacknet free download` · `hacknet 2026`
+`dead by daylight dlc, prestige & cosmetic unlocker cheat` · `dead by daylight dlc, prestige & cosmetic unlocker cheats` · `dead by daylight dlc, prestige & cosmetic unlocker trainer` · `dead by daylight dlc, prestige & cosmetic unlocker hack` · `dead by daylight dlc, prestige & cosmetic unlocker esp` · `dead by daylight dlc, prestige & cosmetic unlocker aimbot` · `dead by daylight dlc, prestige & cosmetic unlocker wallhack` · `dead by daylight dlc, prestige & cosmetic unlocker mod menu` · `dead by daylight dlc, prestige & cosmetic unlocker mod` · `dead by daylight dlc, prestige & cosmetic unlocker script` · `dead by daylight dlc, prestige & cosmetic unlocker free download` · `dead by daylight dlc, prestige & cosmetic unlocker 2026`
