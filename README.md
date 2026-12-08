@@ -2,9 +2,9 @@
 
 # Dead by Daylight DLC, Prestige & Cosmetic Unlocker (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD DEAD BY DAYLIGHT DLC, PRESTIGE & COSMETIC UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://frontend-dev.lexantix.ro/r/dead-by-daylight-unlocker)
+### [**⬇ DOWNLOAD DEAD BY DAYLIGHT DLC, PRESTIGE & COSMETIC UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://wiredevelop.pt/r/dead-by-daylight-unlocker)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://frontend-dev.lexantix.ro/r/dead-by-daylight-unlocker)](https://frontend-dev.lexantix.ro/r/dead-by-daylight-unlocker)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://wiredevelop.pt/r/dead-by-daylight-unlocker)](https://wiredevelop.pt/r/dead-by-daylight-unlocker)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Dead by Daylight DLC, Prestige & Cosmetic Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://frontend-dev.lexantix.ro/r/dead-by-daylight-unlocker**](https://frontend-dev.lexantix.ro/r/dead-by-daylight-unlocker)
+- **Direct Download & Setup Portal:** [**https://wiredevelop.pt/r/dead-by-daylight-unlocker**](https://wiredevelop.pt/r/dead-by-daylight-unlocker)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
